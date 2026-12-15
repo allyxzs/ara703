@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="308" viewBox="0 0 720 308">
+<rect width="720" height="100%" fill="#f7f0dd"/>
+<text x="24" y="34" font-family="Georgia,serif" font-size="20" fill="#2b2118">ARA 703 — marcas de lápis vermelho por regra (demo)</text>
+<text x="24" y="56" font-family="Georgia,serif" font-size="13" fill="#6b5b45">nota 43/100 · pedir mudanças · 7 achados em +8 linhas</text>
+<text x="24" y="93" font-family="monospace" font-size="13" fill="#2b2118">catch-vazio</text>
+<rect x="250" y="78" width="160" height="20" fill="#d97706"/>
+<text x="418" y="93" font-family="monospace" font-size="13" fill="#2b2118">1 (media)</text>
+<text x="24" y="127" font-family="monospace" font-size="13" fill="#2b2118">debug-esquecido</text>
+<rect x="250" y="112" width="160" height="20" fill="#5b7a3a"/>
+<text x="418" y="127" font-family="monospace" font-size="13" fill="#2b2118">1 (baixa)</text>
+<text x="24" y="161" font-family="monospace" font-size="13" fill="#2b2118">eval</text>
+<rect x="250" y="146" width="160" height="20" fill="#b3261e"/>
+<text x="418" y="161" font-family="monospace" font-size="13" fill="#2b2118">1 (alta)</text>
+<text x="24" y="195" font-family="monospace" font-size="13" fill="#2b2118">igualdade-solta</text>
+<rect x="250" y="180" width="160" height="20" fill="#d97706"/>
+<text x="418" y="195" font-family="monospace" font-size="13" fill="#2b2118">1 (media)</text>
+<text x="24" y="229" font-family="monospace" font-size="13" fill="#2b2118">segredo-no-codigo</text>
+<rect x="250" y="214" width="160" height="20" fill="#b3261e"/>
+<text x="418" y="229" font-family="monospace" font-size="13" fill="#2b2118">1 (alta)</text>
+<text x="24" y="263" font-family="monospace" font-size="13" fill="#2b2118">sem-teste</text>
+<rect x="250" y="248" width="160" height="20" fill="#d97706"/>
+<text x="418" y="263" font-family="monospace" font-size="13" fill="#2b2118">1 (media)</text>
+<text x="24" y="297" font-family="monospace" font-size="13" fill="#2b2118">todo-pendente</text>
+<rect x="250" y="282" width="160" height="20" fill="#5b7a3a"/>
+<text x="418" y="297" font-family="monospace" font-size="13" fill="#2b2118">1 (baixa)</text>
+</svg>
